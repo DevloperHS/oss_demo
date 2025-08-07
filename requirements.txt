@@ -1,0 +1,3 @@
+httpx 
+composio-client
+python-dotenv
