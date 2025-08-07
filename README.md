@@ -1,2 +1,3 @@
 # oss_demo
-for sharing
+Add the env keys in environment file
+run `python chat_client.py`
